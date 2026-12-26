@@ -1,0 +1,30 @@
+{
+  "title": "Barcelonan Sunset Spritz",
+  "aspect_ratio": "16:9",
+  "scenes": [
+    {
+      "scene_number": 1,
+      "duration_seconds": 4,
+      "visual_prompt": "A glamorous blonde woman with cascading waves and oversized sunglasses sits at a chic rooftop terrace in Barcelona. She wears a stylish silk slip dress, gently swirling an Aperol Spritz cocktail in a crystal glass. In the soft-focus background, the iconic silhouettes of the Barcelona skyline and Sagrada Familia rise under a warm amber evening sky.",
+      "camera_motion": "Slow push-in shot starting from medium wide to a medium close-up, focusing on her relaxed expression.",
+      "lighting_and_mood": "Cinematic golden hour sunlight casting warm highlights on her skin and catching the sparkling orange liquid in the glass. Sophisticated and luxurious mood.",
+      "negative_prompt": "blurry, low quality, distorted hands, deformed glass, overcast, jerky camera movement"
+    },
+    {
+      "scene_number": 2,
+      "duration_seconds": 5,
+      "visual_prompt": "Close-up shot of the glamorous blonde woman taking a delicate sip from the Aperol Spritz. Condensation beads glisten on the glass stem. A gentle summer breeze catches her blonde hair, framing her face. The background shows blurred terracotta tiles and green potted plants of the terrace.",
+      "camera_motion": "Subtle panning motion following the tilt of the glass, ultra-smooth macro focus transition.",
+      "lighting_and_mood": "Warm, glowing sunset lighting reflecting off the glass surface, creating an elegant, refreshing, and serene atmosphere.",
+      "negative_prompt": "grainy, bad anatomy, spilled liquid, harsh shadows, rapid zoom"
+    },
+    {
+      "scene_number": 3,
+      "duration_seconds": 4,
+      "visual_prompt": "The blonde woman lowers her glass, looks directly toward the camera with a captivating, warm smile, and gazes out over the panoramic Barcelona view as city lights begin to twinkle in the twilight. Lush bougainvillea flowers frame the foreground of the terrace railing.",
+      "camera_motion": "Slow tracking shot from side to front, maintaining a shallow depth of field.",
+      "lighting_and_mood": "Transitioning from golden hour to early blue hour, romantic city lights glowing in the distance, chic and aspirational mood.",
+      "negative_prompt": "overexposed, pixelated, stiff posture, expressionless face, sudden movement"
+    }
+  ]
+}

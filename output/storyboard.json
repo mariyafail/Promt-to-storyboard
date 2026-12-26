@@ -1,0 +1,30 @@
+{
+  "title": "Barcelonan Sunset Spritz",
+  "aspect_ratio": "16:9",
+  "scenes": [
+    {
+      "scene_number": 1,
+      "duration_seconds": 4,
+      "visual_prompt": "A glamorous blonde woman with cascading waves and oversized sunglasses sits at a chic rooftop terrace table in Barcelona, gently swirling an Aperol Spritz with an orange slice. She wears a silk pastel summer dress. In the blurred background, the terracotta rooftops and the famous spires of the Sagrada Familia glow in the distance under a warm afternoon sky.",
+      "camera_motion": "Slow push-in establishing shot, starting medium and ending in a graceful medium close-up.",
+      "lighting_and_mood": "Cinematic golden hour sunlight casting a warm, luxurious glow, relaxed and sophisticated atmosphere.",
+      "negative_prompt": "blur, low quality, distortion, jerky camera, deformed hands, ugly face"
+    },
+    {
+      "scene_number": 2,
+      "duration_seconds": 5,
+      "visual_prompt": "Close-up of the glamorous blonde smiling warmly towards the camera, lifting the crystal glass of Aperol Spritz to take a delicate sip. Condensation beads glisten on the glass. Her golden blonde hair moves gently in a warm evening breeze.",
+      "camera_motion": "Shallow depth of field macro shot with a subtle panning motion tracking the movement of the glass.",
+      "lighting_and_mood": "Soft sunset lighting with lens flare, elegant, chic, and inviting mood.",
+      "negative_prompt": "blur, low quality, distortion, jerky camera, choppy motion, overexposure"
+    },
+    {
+      "scene_number": 3,
+      "duration_seconds": 4,
+      "visual_prompt": "Wide panoramic shot from the terrace overlooking the sprawling Barcelona cityscape at dusk. The blonde woman is seated in the foreground, turned away in profile, admiring the twinkling city lights and the breathtaking horizon.",
+      "camera_motion": "Slow horizontal tracking shot panning from right to left across the skyline.",
+      "lighting_and_mood": "Twilight blue hour transitioning into warm city lights, romantic, dreamy, and upscale mood.",
+      "negative_prompt": "blur, low resolution, grain, distortion, shaky camera, daytime lighting"
+    }
+  ]
+}
