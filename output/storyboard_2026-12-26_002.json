@@ -1,0 +1,30 @@
+{
+  "title": "Barcelona Sunset Aperitif",
+  "aspect_ratio": "16:9",
+  "scenes": [
+    {
+      "scene_number": 1,
+      "duration_seconds": 4,
+      "visual_prompt": "Medium close-up of a glamorous blonde woman wearing elegant oversized sunglasses and a silk summer dress, sitting on a luxurious Barcelona terrace. She gently lifts a vibrant orange Aperol Spritz glass, condensation dripping down the glass, with a slight smile.",
+      "camera_motion": "Slow smooth dolly in towards the subject, shallow depth of field focusing sharply on her and the drink.",
+      "lighting_and_mood": "Warm cinematic golden hour sunlight casting a soft glow, sophisticated and relaxing atmosphere.",
+      "negative_prompt": "blur, low quality, distorted hands, deformed face, jerky camera, overcast sky"
+    },
+    {
+      "scene_number": 2,
+      "duration_seconds": 5,
+      "visual_prompt": "Close-up shot focusing on the condensation-covered Aperol Spritz glass garnished with an orange slice. In the background, the iconic Barcelona skyline featuring the Sagrada Familia silhouette is softly blurred under a warm evening gradient sky.",
+      "camera_motion": "Subtle rack focus shifting from the foreground cocktail to the picturesque urban background, gentle pan right.",
+      "lighting_and_mood": "Warm ambient rooftop lighting mixed with the fading natural sunset, chic and elegant mood.",
+      "negative_prompt": "spilled drink, empty glass, distorted geometry, harsh shadows, grainy texture, low resolution"
+    },
+    {
+      "scene_number": 3,
+      "duration_seconds": 4,
+      "visual_prompt": "Wide panoramic view of the glamorous blonde woman relaxing back in her designer lounge chair on the rooftop terrace, gracefully taking a sip of her drink while gazing out over the sprawling terracotta rooftops and historic architecture of Barcelona.",
+      "camera_motion": "Slow tracking shot moving from left to right, revealing the expansive skyline and the luxurious terrace setting.",
+      "lighting_and_mood": "Dusk settling in with deep blue and orange hues in the sky, serene, luxurious, and aspirational mood.",
+      "negative_prompt": "nighttime pitch black, modern skyscrapers, crowded streets, ugly furniture, motion blur, artifacting"
+    }
+  ]
+}

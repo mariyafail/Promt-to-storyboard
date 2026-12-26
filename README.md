@@ -4,10 +4,10 @@ Automate turning a short video idea into a structured storyboard JSON for genera
 
 ## Pipeline Architecture
 
-1. **User Input (`main.py`)**: Interactively collects a short video concept and aspect ratio preference (`16:9`, `9:16`, etc.).
-2. **Strict Schema Definition (`storyboard_schema.py`)**: Defines Pydantic models (`Storyboard`, `Scene`) ensuring type safety and enforcing required fields (`scene_number`, `duration_seconds`, `visual_prompt`, `camera_motion`, `lighting_and_mood`, `negative_prompt`).
-3. **Gemini Integration (`generator.py`)**: Uses the official `google-genai` Python SDK (`client.models.generate_content`) with `response_mime_type="application/json"` and `response_schema=Storyboard` to guarantee 100% valid structured outputs matching our schema.
-4. **CLI Summary & Export (`main.py`)**: Displays a nicely formatted summary table using `rich` and saves the result to `output/storyboard.json`.
+1. **User Input (`main.py` CLI or `app.py` Web UI)**: Collects a video concept and aspect ratio (`16:9` or `9:16`).
+2. **Strict Schema Definition (`src/storyboard_schema.py`)**: Defines Pydantic models (`Storyboard`, `Scene`) ensuring type safety and enforcing required fields (`scene_number`, `duration_seconds`, `visual_prompt`, `camera_motion`, `lighting_and_mood`, `negative_prompt`).
+3. **Gemini Integration (`src/generator.py`)**: Uses the official `google-genai` Python SDK with `response_mime_type="application/json"` and `response_schema=Storyboard` to guarantee 100% valid structured outputs matching our schema.
+4. **Summary & Export (`output/`)**: Displays scene breakdowns (CLI summary table or Streamlit cards) and automatically saves the JSON using date & index nomenclature (e.g., `output/storyboard_2026-12-26_001.json`).
 
 ---
 
@@ -15,14 +15,17 @@ Automate turning a short video idea into a structured storyboard JSON for genera
 
 ```
 prompt-to-storyboard/
-├── .env                  # Environment variables (GEMINI_API_KEY)
-├── requirements.txt      # Python dependencies
-├── storyboard_schema.py  # Pydantic schema definition
-├── generator.py          # Gemini API client & generation logic
-├── main.py               # CLI runner and file exporter
-├── output/
-│   └── storyboard.json   # Generated storyboard output
-└── README.md             # Documentation
+├── .env                    # Environment variables (GEMINI_API_KEY)
+├── requirements.txt        # Python dependencies
+├── app.py                  # Streamlit Web UI application
+├── main.py                 # Project entry point / CLI launcher
+├── src/
+│   ├── __init__.py
+│   ├── storyboard_schema.py  # Pydantic schema definition
+│   ├── generator.py          # Gemini API client & generation logic
+│   └── main.py               # CLI runner and file exporter logic
+├── output/                 # Generated storyboards output folder
+└── README.md               # Documentation
 ```
 
 ---
@@ -43,9 +46,16 @@ prompt-to-storyboard/
 
 ## Usage
 
+### 💻 Command Line Interface (CLI)
 Run the CLI script:
 ```bash
 python main.py
 ```
 
-Follow the prompts to enter your video idea and aspect ratio. The script will generate the storyboard, display the summary table, and export the JSON to `output/storyboard.json`.
+### 🌐 Streamlit Web UI
+Launch the interactive web UI:
+```bash
+streamlit run app.py
+```
+Open your browser at `http://localhost:8501` to use the web application.
+
