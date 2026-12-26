@@ -75,6 +75,37 @@ Continuation of the generated scenes with a one-click option to **download the J
 
 <img width="512" height="328" alt="Generated storyboard output part 1" src="https://github.com/user-attachments/assets/6593d202-8ad9-4fd2-80d1-11bb24e83a7c" />
 
+---
 
+## Experiment 2: Multi-Scene Consistency Test (Barcelona Rooftop)
+
+To evaluate how well character identity, wardrobe, and environment persist across multiple scenes, the generated JSON storyboard for *"A glamorous blonde woman sipping an Aperol Spritz on a Barcelona rooftop terrace"* was tested across 3 sequential clips using reference frames.
+
+### Visual Results
+
+
+https://github.com/user-attachments/assets/d774f838-40d5-43be-a9ff-7a0a425c0758
+
+
+
+https://github.com/user-attachments/assets/9c0dcef5-ac43-4a61-a935-3a6042938963
+
+
+
+https://github.com/user-attachments/assets/36206ea9-7afb-4876-9fd3-c9986c80257a
+
+
+### Key Findings
+
+* **Strong Character Consistency:** Using the first frame as a visual reference kept the protagonist remarkably consistent across scenes — hair, tortoiseshell sunglasses, white sundress, jewelry, and the Aperol Spritz glass with an orange slice carried over accurately, even when generating Scene 3 on a different platform.
+* **Environment Drift (Main Limitation):** While the subject stayed locked, the background changed noticeably between shots. Scene 1 features a covered terrace with a **dark wrought-iron railing** and a building facade behind her, whereas Scene 3 shifts to an **open rooftop with a stone balustrade** overlooking distant spires. Without strict background anchoring, video models tend to "hallucinate" new terrace layouts whenever the camera angle changes.
+
+---
+
+## Roadmap & Next Improvements
+
+- [ ] **Environment Anchor in Pydantic Schema:** Add a global `environment_anchor` field at the `Storyboard` level (alongside `character_anchor`) so immutable location details (e.g., *same dark wrought-iron railing, same terracotta building facade, same golden-hour lighting*) are automatically injected into every scene prompt.
+- [ ] **Last-Frame-to-Start-Frame Chaining:** Move from loose image references to strict `Image-to-Video` chaining (feeding the final frame of Scene N as the starting frame of Scene N+1) to minimize background jumps.
+- [ ] **One-Click Prompt Flattener:** Add a helper in `app.py` to generate ready-to-paste flattened prompt strings for Kling AI, Hailuo, Runway, and Seedance alongside the raw JSON export.
 
 
