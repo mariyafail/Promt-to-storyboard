@@ -82,17 +82,12 @@ Continuation of the generated scenes with a one-click option to **download the J
 To evaluate how well character identity, wardrobe, and environment persist across multiple scenes, the generated JSON storyboard for *"A glamorous blonde woman sipping an Aperol Spritz on a Barcelona rooftop terrace"* was tested across 3 sequential clips using reference frames.
 
 ### Visual Results
-
-
-https://github.com/user-attachments/assets/d774f838-40d5-43be-a9ff-7a0a425c0758
-
-
+https://github.com/user-attachments/assets/36206ea9-7afb-4876-9fd3-c9986c80257a
 
 https://github.com/user-attachments/assets/9c0dcef5-ac43-4a61-a935-3a6042938963
 
+https://github.com/user-attachments/assets/d774f838-40d5-43be-a9ff-7a0a425c0758
 
-
-https://github.com/user-attachments/assets/36206ea9-7afb-4876-9fd3-c9986c80257a
 
 
 ### Key Findings
