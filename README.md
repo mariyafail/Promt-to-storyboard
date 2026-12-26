@@ -68,13 +68,12 @@ Enter a simple video idea into the text box, choose the aspect ratio, and click 
 
 ### 2. Generated Storyboard (Part 1)
 The app converts the idea into a structured multi-scene storyboard with duration, visual prompt, camera motion, lighting/mood, and negative prompts.
-
-<img width="512" height="328" alt="Generated storyboard output part 1" src="https://github.com/user-attachments/assets/6593d202-8ad9-4fd2-80d1-11bb24e83a7c" />
+<img width="512" height="342" alt="Generated storyboard output part 2 and JSON download" src="https://github.com/user-attachments/assets/b1d3908c-8fd8-4dd6-96a9-df6ebf23552c" />
 
 ### 3. Generated Storyboard (Part 2) & JSON Export
 Continuation of the generated scenes with a one-click option to **download the JSON file**. The output is also **automatically saved** to the `output/` folder in the repository.
 
-<img width="512" height="342" alt="Generated storyboard output part 2 and JSON download" src="https://github.com/user-attachments/assets/b1d3908c-8fd8-4dd6-96a9-df6ebf23552c" />
+<img width="512" height="328" alt="Generated storyboard output part 1" src="https://github.com/user-attachments/assets/6593d202-8ad9-4fd2-80d1-11bb24e83a7c" />
 
 
 
