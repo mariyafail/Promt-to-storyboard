@@ -59,42 +59,6 @@ streamlit run app.py
 ```
 Open your browser at `http://localhost:8501` to use the web application.
 
-## Demo (Streamlit UI)
-
-### 1. Input Prompt
-Enter a simple video idea into the text box, choose the aspect ratio, and click generate to trigger the structured LLM pipeline.
-
-<img width="512" height="203" alt="Input prompt in Streamlit UI" src="https://github.com/user-attachments/assets/fbd90f5e-4813-4200-affe-03c334e85fb6" />
-
-### 2. Generated Storyboard (Part 1)
-The app converts the idea into a structured multi-scene storyboard with duration, visual prompt, camera motion, lighting/mood, and negative prompts.
-<img width="512" height="342" alt="Generated storyboard output part 2 and JSON download" src="https://github.com/user-attachments/assets/b1d3908c-8fd8-4dd6-96a9-df6ebf23552c" />
-
-### 3. Generated Storyboard (Part 2) & JSON Export
-Continuation of the generated scenes with a one-click option to **download the JSON file**. The output is also **automatically saved** to the `output/` folder in the repository.
-
-<img width="512" height="328" alt="Generated storyboard output part 1" src="https://github.com/user-attachments/assets/6593d202-8ad9-4fd2-80d1-11bb24e83a7c" />
-
----
-
-## Experiment 2: Multi-Scene Consistency Test (Barcelona Rooftop)
-
-To evaluate how well character identity, wardrobe, and environment persist across multiple scenes, the generated JSON storyboard for *"A glamorous blonde woman sipping an Aperol Spritz on a Barcelona rooftop terrace"* was tested across 3 sequential clips using reference frames.
-
-### Visual Results
-https://github.com/user-attachments/assets/36206ea9-7afb-4876-9fd3-c9986c80257a
-
-https://github.com/user-attachments/assets/9c0dcef5-ac43-4a61-a935-3a6042938963
-
-https://github.com/user-attachments/assets/d774f838-40d5-43be-a9ff-7a0a425c0758
-
-
-
-### Key Findings
-
-* **Strong Character Consistency:** Using the first frame as a visual reference kept the protagonist remarkably consistent across scenes — hair, tortoiseshell sunglasses, white sundress, jewelry, and the Aperol Spritz glass with an orange slice carried over accurately, even when generating Scene 3 on a different platform.
-* **Environment Drift (Main Limitation):** While the subject stayed locked, the background changed noticeably between shots. Scene 1 features a covered terrace with a **dark wrought-iron railing** and a building facade behind her, whereas Scene 3 shifts to an **open rooftop with a stone balustrade** overlooking distant spires. Without strict background anchoring, video models tend to "hallucinate" new terrace layouts whenever the camera angle changes.
-
 ---
 
 ## Roadmap & Next Improvements
